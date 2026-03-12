@@ -1,0 +1,56 @@
+# Environment files
+.env
+.env.backup
+.env.production
+
+# Application cache
+/bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Dependencies
+/vendor
+/node_modules
+
+# Build artifacts
+/public/build
+/public/hot
+
+# Storage files
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/app/*
+/storage/framework/*
+/storage/logs/*
+!storage/app/.gitignore
+!storage/framework/.gitignore
+!storage/logs/.gitignore
+
+# Logs
+*.log
+npm-debug.log
+yarn-error.log
+
+# IDE & Editor
+/.idea
+/.vscode
+/.nova
+/.fleet
+/.zed
+/.phpunit.cache
+.phpactor.json
+/.history
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing
+.phpunit.result.cache
+
+# Auth
+/auth.json
+
+# Homestead
+Homestead.json
+Homestead.yaml
